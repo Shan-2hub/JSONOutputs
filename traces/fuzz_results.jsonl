@@ -1,0 +1,1 @@
+{"event": "fuzz_measurement", "inputs": 100, "success_rate_after_percent": 80.0, "success_rate_before_percent": 20.0, "timestamp": "2026-12-29T08:37:36.556859+00:00", "valid_after_repair": 80, "valid_before_repair": 20}

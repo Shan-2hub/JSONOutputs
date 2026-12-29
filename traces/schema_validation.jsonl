@@ -1,0 +1,2 @@
+{"event": "schema_validation_succeeded", "schema_name": "Ticket", "timestamp": "2026-12-29T08:37:36.559454+00:00"}
+{"event": "schema_validation_failure", "failure_type": "int_type", "timestamp": "2026-12-29T08:37:36.561547+00:00"}
